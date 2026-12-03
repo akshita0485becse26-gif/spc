@@ -1,4 +1,4 @@
-//practicle 26.c
+//practical 26.c
 #include <stdio.h>
 /* Include other headers as needed */
 int main()
