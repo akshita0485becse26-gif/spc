@@ -1,3 +1,4 @@
+//practicle 25.c
 #include <stdio.h>
 int main()
 {
