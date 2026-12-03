@@ -1,3 +1,4 @@
+//practical 1.c
 #include <stdio.h>
 int sum=0;
 long long sumOfDigits(long long n){
