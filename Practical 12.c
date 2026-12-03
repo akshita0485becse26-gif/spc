@@ -1,4 +1,4 @@
-//practical12.c
+//practical 12.c
 #include <stdio.h>
 int main() {
     int a,b;
