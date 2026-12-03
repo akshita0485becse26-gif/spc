@@ -1,3 +1,4 @@
+//practicle 7.c
 #include <stdio.h>
 int main() {
     int a,b,c;
