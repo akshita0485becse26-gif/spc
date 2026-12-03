@@ -1,3 +1,4 @@
+//practical 11.c
 #include <stdio.h>
 int main() {
     int a,b;
