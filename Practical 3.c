@@ -1,3 +1,4 @@
+//practical3.c
 #include <stdio.h>
 int main() {
     int num;
