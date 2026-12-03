@@ -1,4 +1,4 @@
-//practicle 5.c
+//practical 5.c
 #include <stdio.h>
 #include <math.h>
 int main() {
