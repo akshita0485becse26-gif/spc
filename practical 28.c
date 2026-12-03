@@ -1,4 +1,4 @@
-//practicle 28.c
+//practical 28.c
 #include <stdio.h>
 int main()
 {
