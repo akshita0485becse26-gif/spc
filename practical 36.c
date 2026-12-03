@@ -1,4 +1,4 @@
-//practicle 36.c
+//practical 36.c
 #include <stdio.h>
 int main()
 {
