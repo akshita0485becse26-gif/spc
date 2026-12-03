@@ -1,3 +1,4 @@
+//practical 18.c
 #include <stdio.h>
 int main()
 {
