@@ -1,4 +1,4 @@
-//practicle 37.c
+//practical 37.c
 #include <stdio.h>
 /* Include other headers as needed */
 int main()
